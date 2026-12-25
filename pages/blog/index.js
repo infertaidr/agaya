@@ -3,6 +3,65 @@ import { useState } from 'react';
 const POSTS = {
   en: [
     {
+      id: 8, tag: 'IVF & ART',
+      title: 'IUI Is Not Mini-IVF — The Real Difference Between IUI and IVF',
+      excerpt: 'IUI is not a smaller version of IVF. Where fertilization happens, what each treatment requires, and which diagnosis each one actually fits.',
+      date: 'December 25, 2026', readTime: '6 min read',
+      content: `## The Most Common Mix-Up I Hear
+
+"Doctor, should we start with the mini version first?" I hear some version of this question almost every week. Many couples assume IUI (intrauterine insemination, often called 인공수정 in Korean) is simply a smaller, gentler edition of IVF — same treatment, lower dose. It is not. IUI and IVF are **fundamentally different treatments**: they differ in where fertilization happens, what they require from your body, and which diagnoses they can actually help with. Choosing between them is not about which one is "stronger." It is about which one matches your situation.
+
+## What IUI Actually Does
+
+In IUI, washed and concentrated sperm is placed directly into the uterus around the time of ovulation, using a thin catheter. That is the whole procedure — it takes a few minutes and usually needs no anesthesia. Ovulation may happen naturally or with medication that helps one or a few follicles mature.
+
+The key point: **fertilization still happens inside your body**, in the fallopian tube, just as it would without treatment. IUI simply gives sperm a shorter, clearer path. For that path to work, at least one fallopian tube must be open, ovulation must occur, and the sperm sample after washing must contain enough moving sperm. If any of those pieces is missing, IUI cannot compensate for it — no matter how many times it is repeated.
+
+## What IVF Actually Does
+
+In IVF (in vitro fertilization), the ovaries are stimulated so several eggs mature in one cycle. The eggs are then retrieved with a needle under sedation, and fertilization happens **in the laboratory** — either by mixing eggs and sperm, or by injecting a single sperm into each egg (ICSI) when sperm numbers or movement are very low. The resulting embryos grow for a few days, and one (sometimes more, though single transfer is increasingly standard) is transferred into the uterus. Extra good-quality embryos can be frozen for later attempts.
+
+Because fertilization happens in the lab, IVF bypasses the fallopian tubes entirely and can work even with very few sperm. It also lets us see things IUI never shows: whether fertilization occurs, and how embryos develop.
+
+## Side by Side
+
+**Where fertilization happens** — IUI: inside the body, in the tube. IVF: in the laboratory.
+**Fallopian tubes** — IUI: at least one must be open. IVF: not needed.
+**Sperm requirements** — IUI: a reasonable number of moving sperm after washing. IVF: can work with very low numbers, especially with ICSI.
+**Egg retrieval** — IUI: none. IVF: a minor procedure under sedation.
+**Embryo selection and freezing** — IUI: not possible. IVF: embryos can be observed, selected, tested in some cases, and frozen.
+**Multiple pregnancy risk** — IUI: harder to control if several follicles mature; careful monitoring matters. IVF: largely controlled by transferring one embryo.
+**Cost and burden** — IUI: simpler, fewer visits, lower cost per cycle. IVF: more medication, monitoring, procedures, and higher cost per cycle — but also more information and, for many diagnoses, a higher chance per attempt.
+
+One honest note on success rates: there is no single number that applies to you. Chances with either treatment vary a great deal with age, diagnosis, egg reserve, and sperm quality. Anyone quoting you one fixed percentage without knowing your results is guessing.
+
+## Which Treatment Fits Which Diagnosis?
+
+**Unexplained infertility** — When tests look normal, IUI with ovulation medication is often a reasonable first step, especially at younger ages.
+**Mild male factor** — If sperm numbers are somewhat reduced but still adequate after washing, IUI can help. Severe male factor usually needs IVF with ICSI.
+**Ovulation disorders** — If the main problem is irregular or absent ovulation (for example in PCOS) and tubes and sperm are fine, medication to induce ovulation, sometimes with IUI, is often tried first.
+**Blocked tubes** — IUI cannot work if both tubes are blocked. IVF is the route that bypasses them.
+**Age and egg reserve** — As age rises and egg reserve falls, time becomes the scarcest resource. Many specialists discuss moving to IVF sooner rather than spending many cycles on IUI.
+**Repeated unsuccessful attempts** — If several well-timed IUI cycles have not worked, that itself is information: it is usually time to reassess and discuss IVF.
+
+## How Many Times Should You Try?
+
+There is no universal number, and I would be cautious with anyone who gives you one. In general, if IUI is going to work for a couple, it most often does so within the first few cycles; continuing indefinitely rarely changes the outcome and costs time — which, in fertility care, is a real cost. The right stopping point depends on your age, diagnosis, how the cycles went, and your emotional and financial reserves. Decide on a review point with your doctor *before* you start, so each negative test is not a fresh crisis of decision-making.
+
+## Questions Worth Asking at Your Appointment
+
+Are my tubes open, and how do we know? How many moving sperm were there after washing? How many follicles are we aiming for, and what is our plan if too many develop? Given my age and egg reserve, how many IUI cycles make sense before we reconsider? If we move to IVF, would we need ICSI, and why?
+
+## A Last Word
+
+Neither treatment is "better." IUI is simpler and gentler, and for the right diagnosis it is exactly enough. IVF asks more of you, but it can overcome problems IUI physically cannot. The kindest plan is the one matched to your actual diagnosis — not the one that merely sounds easier.
+
+I explained this in 30 seconds in a short video: <a href="https://www.instagram.com/reel/DhW44ZizmQH/" target="_blank" rel="noopener noreferrer">IUI ≠ Mini-IVF on Instagram</a>.
+
+---
+*General information only — this article does not replace personal medical advice or a consultation about your own situation. Written by Dr. Muhi Kim, a Korean OB/GYN and fertility specialist.*`
+    },
+    {
       id: 7, tag: 'Fertility Tips',
       title: "Timing Isn't Everything — But Sperm Supply Is",
       excerpt: "A practical tip most couples trying to conceive overlook: you can time things perfectly and still fail if sperm reserves are already depleted.",
@@ -164,6 +223,71 @@ Levothyroxine treatment is safe and effective. Ask your doctor for TSH, Free T4,
     },
   ],
   ko: [
+    {
+      id: 8, tag: 'IVF & 보조생식술',
+      title: '인공수정은 미니 시험관이 아니에요 — IUI와 IVF의 진짜 차이',
+      excerpt: '인공수정은 시험관의 작은 버전이 아닙니다. 수정이 일어나는 장소부터, 어떤 진단에 어떤 치료가 맞는지까지 정리했습니다.',
+      date: '2026년 12월 25일', readTime: '6분 읽기',
+      content: `## 진료실에서 가장 많이 듣는 착각
+
+"선생님, 일단 가벼운 것부터 해볼까요?" 거의 매주 듣는 질문입니다. 많은 분들이 인공수정(IUI)을 시험관 시술(IVF)의 작은 버전, 즉 같은 치료를 약하게 하는 것이라고 생각하십니다. 그렇지 않습니다. 인공수정과 시험관은 **근본적으로 다른 치료**입니다. 수정이 일어나는 장소도, 몸에 요구되는 조건도, 도움이 되는 진단도 다릅니다. 어느 쪽이 더 "센" 치료인지가 아니라, 내 상황에 어느 쪽이 맞는지가 중요합니다.
+
+## 인공수정은 실제로 무엇을 하나요
+
+인공수정은 배란 시기에 맞춰, 씻어 농축한 정자를 가느다란 관으로 자궁 안에 직접 넣어주는 시술입니다. 몇 분이면 끝나고 보통 마취도 필요 없습니다. 배란은 자연적으로 일어나기도 하고, 난포가 한두 개 자라도록 돕는 약을 쓰기도 합니다.
+
+핵심은 이것입니다. **수정은 여전히 몸 안에서, 나팔관에서 일어납니다.** 치료를 받지 않을 때와 같은 장소입니다. 인공수정은 정자가 가야 할 길을 짧고 수월하게 만들어줄 뿐입니다. 그래서 이 길이 성립하려면 최소 한쪽 나팔관이 열려 있어야 하고, 배란이 일어나야 하며, 씻은 뒤에도 움직이는 정자가 충분히 있어야 합니다. 이 중 하나라도 빠져 있으면, 인공수정을 몇 번 반복해도 그 빈자리를 대신할 수는 없습니다.
+
+## 시험관은 실제로 무엇을 하나요
+
+시험관 시술(IVF)은 난소를 자극해 한 주기에 여러 개의 난자가 자라게 한 뒤, 진정 상태에서 바늘로 난자를 채취합니다. 수정은 **실험실에서** 일어납니다. 난자와 정자를 함께 두기도 하고, 정자 수나 운동성이 매우 낮을 때는 정자 하나를 난자에 직접 주입하기도 합니다(미세수정, ICSI). 그렇게 만들어진 배아를 며칠 키운 뒤 자궁에 이식합니다. 요즘은 한 개만 이식하는 경우가 늘고 있고, 남은 좋은 배아는 얼려두었다가 다음 시도에 쓸 수 있습니다.
+
+수정이 실험실에서 일어나기 때문에 시험관은 나팔관을 완전히 우회하고, 정자가 아주 적어도 가능합니다. 또 인공수정에서는 볼 수 없는 것들 — 수정이 되는지, 배아가 어떻게 자라는지 — 을 확인할 수 있습니다.
+
+## 나란히 놓고 보면
+
+**수정 장소** — 인공수정: 몸 안, 나팔관. 시험관: 실험실.
+**나팔관** — 인공수정: 최소 한쪽은 열려 있어야 합니다. 시험관: 필요 없습니다.
+**정자 조건** — 인공수정: 씻은 뒤 움직이는 정자가 어느 정도 필요합니다. 시험관: 아주 적어도 가능하며, 특히 미세수정을 쓰면 더 그렇습니다.
+**난자 채취** — 인공수정: 없습니다. 시험관: 진정 상태에서 하는 간단한 시술이 있습니다.
+**배아 선택과 동결** — 인공수정: 불가능합니다. 시험관: 배아를 관찰하고 고를 수 있고, 경우에 따라 검사도, 동결도 가능합니다.
+**다태 임신 위험 관리** — 인공수정: 난포가 여러 개 자라면 조절이 어려워 세심한 관찰이 필요합니다. 시험관: 배아를 한 개만 이식하면 대부분 조절됩니다.
+**비용과 부담** — 인공수정: 단순하고 내원이 적으며 주기당 비용이 낮습니다. 시험관: 약, 검사, 시술이 많고 주기당 비용이 높지만, 얻을 수 있는 정보가 많고 많은 진단에서 시도당 임신 가능성이 더 높습니다.
+
+성공률에 대해 솔직히 말씀드리면, 누구에게나 적용되는 하나의 숫자는 없습니다. 두 치료 모두 나이, 진단, 난소예비력, 정자 상태에 따라 가능성이 크게 달라집니다. 검사 결과를 모른 채 고정된 퍼센트를 말하는 사람은 추측하고 있는 것입니다.
+
+## 어떤 진단에 어떤 치료가 맞을까요
+
+**원인불명 난임** — 검사가 정상이라면, 특히 나이가 젊을 때는 배란유도제와 인공수정을 먼저 시도하는 것이 합리적인 경우가 많습니다.
+**경증 남성요인** — 정자가 다소 적어도 씻은 뒤 충분하다면 인공수정이 도움이 될 수 있습니다. 중증 남성요인은 보통 미세수정을 동반한 시험관이 필요합니다.
+**배란장애** — 다낭성난소증후군처럼 배란이 불규칙하거나 없는 것이 주된 문제이고 나팔관과 정자가 괜찮다면, 배란유도와 인공수정을 먼저 시도하는 경우가 많습니다.
+**나팔관 폐쇄** — 양쪽 나팔관이 막혀 있으면 인공수정은 성립하지 않습니다. 나팔관을 우회하는 시험관이 길입니다.
+**연령과 난소예비력** — 나이가 들수록, 난소예비력이 낮을수록 시간은 가장 부족한 자원입니다. 인공수정에 여러 주기를 쓰기보다 시험관으로 일찍 넘어가는 것을 논의하는 경우가 많습니다.
+**반복된 실패** — 시기를 잘 맞춘 인공수정을 여러 번 했는데도 임신이 되지 않았다면, 그 자체가 정보입니다. 다시 평가하고 시험관을 논의할 때가 된 것입니다.
+
+## 치료를 고를 때 함께 생각할 것들
+
+의학적인 조건만큼이나 두 분의 상황도 중요합니다. 내원 횟수가 잦아지면 직장과 일정 조율이 어려워질 수 있고, 주사를 맞는 과정이나 채취 시술에 대한 두려움도 사람마다 다릅니다. 비용 역시 한 번의 시도만으로 판단하기보다, 전체 여정에서 어느 순서로 쓰는 것이 나은지를 함께 보아야 합니다. 예를 들어 인공수정을 여러 주기 반복하는 동안 시간과 비용이 쌓이면, 처음부터 시험관을 선택했을 때와 총부담이 비슷해지는 경우도 있습니다. 반대로 나이가 젊고 조건이 잘 맞는 분에게는 인공수정이 몸과 마음, 지갑 모두에 가벼운 첫걸음이 될 수 있습니다.
+
+또 하나, 치료를 시작하기 전에 기본 검사가 갖춰져 있는지도 확인해보세요. 나팔관 검사, 정액검사, 배란 확인, 난소예비력 검사가 있어야 "왜 이 치료인지"를 설명할 수 있습니다. 검사가 부족한 상태에서 치료만 반복하면, 안 되는 이유를 모른 채 시간만 흘러갈 수 있습니다. 좋은 치료 계획은 시술 이름보다, 그 선택의 이유를 두 분이 이해하고 동의하는 데서 시작됩니다.
+
+## 몇 번까지 해볼까요
+
+모두에게 맞는 횟수는 없습니다. 하나의 숫자를 단정하는 말은 조심해서 들으셔야 합니다. 일반적으로 인공수정이 효과를 볼 부부라면 처음 몇 주기 안에 되는 경우가 많고, 무기한 반복한다고 결과가 달라지는 경우는 드뭅니다. 그리고 난임 치료에서 시간은 실제 비용입니다. 적절한 중단 시점은 나이, 진단, 주기가 어떻게 진행됐는지, 정서적·경제적 여력에 따라 다릅니다. 시작하기 *전에* 담당 의사와 "언제 다시 검토할지"를 정해두시면, 음성 결과를 받을 때마다 처음부터 고민하지 않으셔도 됩니다.
+
+## 진료에서 물어보면 좋은 질문
+
+제 나팔관은 열려 있나요, 어떻게 확인했나요? 씻은 뒤 움직이는 정자는 얼마나 됐나요? 난포는 몇 개를 목표로 하나요, 너무 많이 자라면 계획은 무엇인가요? 제 나이와 난소예비력을 고려하면 인공수정을 몇 주기까지 해보고 다시 논의하는 게 좋을까요? 시험관으로 가면 미세수정이 필요한가요, 왜 그런가요?
+
+## 마치며
+
+어느 치료가 더 좋은 것은 아닙니다. 인공수정은 단순하고 부담이 적으며, 맞는 진단에서는 그것으로 충분합니다. 시험관은 요구하는 것이 많지만, 인공수정이 물리적으로 넘을 수 없는 문제를 넘을 수 있습니다. 가장 다정한 계획은 쉬워 보이는 치료가 아니라, 내 진단에 맞는 치료입니다.
+
+30초 영상으로도 설명해두었습니다: <a href="https://youtube.com/shorts/M5ctYN_DR4I" target="_blank" rel="noopener noreferrer">인공수정은 미니 시험관이 아니에요 (유튜브 쇼츠)</a>.
+
+---
+*일반 정보이며, 개인의 진료 상담을 대신하지 않습니다. 한국 산부인과 전문의이자 난임 전문의인 Dr. Muhi Kim이 작성했습니다.*`
+    },
     {
       id: 7, tag: '임신 준비',
       title: '배란 타이밍만큼 중요한 것 — 정자 수',
