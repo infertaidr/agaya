@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import Head from 'next/head';
 
 // ── SYSTEM PROMPTS ──────────────────────────────────────────
 const SYSTEM = {
@@ -65,14 +66,7 @@ export default function Home() {
   const [imgPreview, setImgPreview] = useState('');
   const [imgResult, setImgResult] = useState('');
   const [imgLoading, setImgLoading] = useState(false);
-  const [agreed, setAgreed] = useState(false);
 
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem('agaya_agreed');
-      if (saved === 'true') setAgreed(true);
-    } catch(e) {}
-  }, []);
 
   useEffect(() => {
     try {
@@ -356,58 +350,28 @@ export default function Home() {
     setImgLoading(false);
   }
 
-  // ── 동의 팝업 ──
-  if (!agreed) {
-    return (
-      <div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.5)', display: 'flex', alignItems: 'flex-end', justifyContent: 'center', zIndex: 9999 }}>
-        <div style={{ background: 'white', borderRadius: '24px 24px 0 0', padding: '8px 28px 40px', width: '100%', maxHeight: '72vh', overflowY: 'auto', boxShadow: '0 -4px 24px rgba(0,0,0,0.15)' }}>
-          <div style={{ display: 'flex', justifyContent: 'center', paddingTop: 12, marginBottom: 16 }}>
-            <div style={{ width: 40, height: 4, borderRadius: 2, background: '#d1d5db' }} />
-          </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 20 }}>
-            <div style={{ width: 36, height: 36, borderRadius: '50%', background: '#1D9E75', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontSize: 18 }}>🌿</div>
-            <div>
-              <h2 style={{ fontSize: 18, fontWeight: 700, margin: 0 }}>Agaya Service Notice</h2>
-              <p style={{ fontSize: 12, color: '#6b7280', margin: 0 }}>Please read before using</p>
-            </div>
-          </div>
-          <div style={{ background: '#FEF3C7', borderRadius: 10, padding: '14px 16px', marginBottom: 16, border: '1px solid #FCD34D', fontSize: 13, color: '#92400E', lineHeight: 1.7 }}>
-            <strong>⚕️ Important Notice</strong><br/>
-            This service is <strong>not a medical act</strong> and is not a licensed medical device.<br/>
-            All information provided is <strong>general educational information only</strong> and does not replace medical diagnosis, prescription, or treatment.
-          </div>
-          <div style={{ fontSize: 13, color: '#374151', lineHeight: 1.8, marginBottom: 20 }}>
-            <p style={{ margin: '0 0 8px', fontWeight: 600 }}>Privacy Policy</p>
-            <p style={{ margin: '0 0 6px' }}>• Menstrual cycle data is stored <strong>only on your device (localStorage)</strong> and is never sent to our servers or shared externally.</p>
-            <p style={{ margin: '0 0 6px' }}>• AI chat content is not stored after responses are generated.</p>
-            <p style={{ margin: '0 0 16px' }}>• In case of emergency, immediately call your local emergency number or visit the nearest emergency room.</p>
-            <p style={{ margin: 0, fontWeight: 600 }}>Terms of Use</p>
-            <p style={{ margin: '4px 0 0', color: '#6b7280' }}>Agaya and its providers are not medically liable for outcomes resulting from use of this service. All health-related decisions should be made in consultation with a qualified medical professional.</p>
-          </div>
-          <button
-            onClick={() => { setAgreed(true); try { localStorage.setItem('agaya_agreed', 'true'); } catch(e) {} }}
-            style={{ width: '100%', padding: '12px', background: '#1D9E75', color: 'white', border: 'none', borderRadius: 10, cursor: 'pointer', fontSize: 15, fontWeight: 600 }}>
-            I have read and agree to the above
-          </button>
-          <p style={{ fontSize: 11, color: '#9ca3af', textAlign: 'center', marginTop: 10 }}>You can use the service after agreeing</p>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div style={{ maxWidth: 800, margin: '0 auto', padding: '20px 20px 80px', fontFamily: 'system-ui, sans-serif' }}>
+      <Head>
+        <title>AGAYA — Fertility AI by Dr. Muhi Kim</title>
+        <meta name="description" content="Agaya is a fertility health information assistant by Dr. Muhi Kim, a Korean OB/GYN and fertility specialist. General educational information only — not medical advice." />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+      </Head>
 
       {/* ── HEADER ── */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24, paddingBottom: 16, borderBottom: '1px solid #e5e7eb' }}>
-        <div style={{ width: 44, height: 44, borderRadius: '50%', background: '#1D9E75', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 22 }}>🌿</div>
-        <div>
+      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginBottom: 24, paddingBottom: 16, borderBottom: '1px solid #e5e7eb' }}>
+        <img src="/dr-urangejuice.jpg" alt="Dr Urangejuice" style={{ width: 52, height: 52, borderRadius: '50%', objectFit: 'cover', objectPosition: 'top', border: '2px solid #FDBA74', flexShrink: 0 }} />
+        <div style={{ flex: '1 1 220px', minWidth: 0 }}>
           <h1 style={{ fontSize: 22, fontWeight: 600, margin: 0 }}>Agaya</h1>
           <p style={{ fontSize: 13, color: '#6b7280', margin: 0 }}>Fertility AI by a Korean Doctor</p>
+          <p style={{ fontSize: 12, color: '#9ca3af', margin: '2px 0 0' }}>By Dr. Muhi Kim, a Korean OB/GYN & fertility specialist in Changwon, Korea</p>
         </div>
-        <div style={{ marginLeft: 'auto', display: 'flex', gap: 6, alignItems: 'center' }}>
+        <div style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
           <a href="/blog" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #5DCAA5', color: '#0F6E56', background: '#E1F5EE', fontSize: 12, textDecoration: 'none', fontWeight: 500 }}>
             📝 Blog
+          </a>
+          <a href="https://www.instagram.com/agaya_by_korean_obgyn" target="_blank" rel="noopener noreferrer" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #FDBA74', color: '#9A3412', background: '#FFF7ED', fontSize: 12, textDecoration: 'none', fontWeight: 500 }}>
+            🍊 Instagram
           </a>
           <select value={lang} onChange={e => setLang(e.target.value)}
             style={{ padding: '5px 10px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 13, color: '#0F6E56', background: '#E1F5EE', cursor: 'pointer', fontWeight: 500 }}>
@@ -420,6 +384,10 @@ export default function Home() {
           </select>
         </div>
       </div>
+
+      <p style={{ fontSize: 12, color: '#92400E', background: '#FFFBEB', border: '1px solid #FDE68A', borderRadius: 8, padding: '8px 12px', margin: '0 0 16px', lineHeight: 1.6 }}>
+        ⚕️ General educational information only — not medical advice, diagnosis, or treatment. In an emergency, contact your local emergency services. <a href="#service-notice" style={{ color: '#B45309', fontWeight: 600 }}>Service notice & disclaimer ↓</a>
+      </p>
 
       {/* ── CHAT ── */}
       {tab === 'chat' && (
@@ -591,13 +559,13 @@ export default function Home() {
       )}
 
       {/* ── FOOTER ── */}
-      <div style={{ marginTop: 48, padding: '16px 20px', background: '#f9fafb', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 12, color: '#6b7280', lineHeight: 1.9 }}>
+      <div id="service-notice" style={{ marginTop: 48, padding: '16px 20px', background: '#f9fafb', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 12, color: '#6b7280', lineHeight: 1.9 }}>
         <p style={{ fontWeight: 600, color: '#374151', marginBottom: 8, fontSize: 13 }}>📋 Service Notice & Disclaimer</p>
         <p style={{ margin: '0 0 4px' }}>• Agaya is not a medical act and is not a licensed medical device.</p>
         <p style={{ margin: '0 0 4px' }}>• All information is for general educational purposes only and does not replace medical diagnosis, prescription, or treatment.</p>
         <p style={{ margin: '0 0 4px' }}>• Menstrual cycle data is stored only on your device and is never sent to our servers.</p>
         <p style={{ margin: '0 0 4px' }}>• In case of emergency, immediately contact your local emergency services or visit the nearest emergency room.</p>
-        <p style={{ margin: '0 0 8px' }}>• Service by OB/GYN & Fertility Specialist | <a href="https://agaya.net" style={{ color: '#1D9E75', textDecoration: 'none' }}>agaya.net</a></p>
+        <p style={{ margin: '0 0 8px' }}>• By Dr. Muhi Kim, a Korean OB/GYN & fertility specialist in Changwon, Korea | <a href="https://www.instagram.com/agaya_by_korean_obgyn" target="_blank" rel="noopener noreferrer" style={{ color: '#1D9E75', textDecoration: 'none' }}>@agaya_by_korean_obgyn</a> | <a href="https://agaya.net" style={{ color: '#1D9E75', textDecoration: 'none' }}>agaya.net</a></p>
         <p style={{ margin: 0, color: '#9ca3af' }}>© 2026 Agaya. All rights reserved.</p>
       </div>
 
