@@ -389,6 +389,13 @@ export default function Home() {
         ⚕️ General educational information only — not medical advice, diagnosis, or treatment. In an emergency, contact your local emergency services. <a href="#service-notice" style={{ color: '#B45309', fontWeight: 600 }}>Service notice & disclaimer ↓</a>
       </p>
 
+      <div style={{ background: '#FFF7ED', border: '1px solid #FDBA74', borderRadius: 12, padding: '14px 16px', margin: '0 0 16px' }}>
+        <p style={{ margin: '0 0 6px', fontSize: 15, fontWeight: 700, color: '#9A3412' }}>🍊 Free Fertile Window Checklist · 무료 임신가능기간 체크리스트</p>
+        <p style={{ margin: '0 0 10px', fontSize: 13, color: '#7C2D12', lineHeight: 1.6 }}>Ovulation is one day. The window is a week. 배란은 하루, 기회는 일주일.</p>
+        <a href="/fertile-window-checklist-en.pdf" download style={{ display: 'inline-block', padding: '7px 14px', borderRadius: 8, background: '#F97316', color: 'white', fontSize: 13, fontWeight: 600, textDecoration: 'none', marginRight: 8 }}>English PDF ↓</a>
+        <a href="/fertile-window-checklist-ko.pdf" download style={{ display: 'inline-block', padding: '7px 14px', borderRadius: 8, background: 'white', color: '#9A3412', border: '1px solid #FDBA74', fontSize: 13, fontWeight: 600, textDecoration: 'none' }}>한국어 PDF ↓</a>
+      </div>
+
       {/* ── CHAT ── */}
       {tab === 'chat' && (
         <div>
