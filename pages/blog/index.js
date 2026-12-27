@@ -1,3 +1,4 @@
+import Head from 'next/head';
 import { useState } from 'react';
 
 const POSTS = {
@@ -587,13 +588,13 @@ Rules:
   }
 
   const S = {
-    page: { maxWidth: 860, margin: '0 auto', padding: '0 20px 60px', fontFamily: 'Georgia, serif', background: '#FAF6F0', minHeight: '100vh' },
-    nav: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '18px 0', borderBottom: '1px solid #E8D9C0', marginBottom: 40 },
-    navLeft: { display: 'flex', alignItems: 'center', gap: 20 },
+    page: { maxWidth: 860, margin: '0 auto', padding: '0 20px 60px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%', fontFamily: 'Georgia, serif', background: '#FAF6F0', minHeight: '100vh' },
+    nav: { display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', justifyContent: 'space-between', padding: '18px 0', borderBottom: '1px solid #E8D9C0', marginBottom: 40 },
+    navLeft: { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 14, minWidth: 0 },
     navLogo: { fontSize: 22, fontWeight: 400, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#2A1F14', textDecoration: 'none', fontFamily: 'Georgia, serif' },
     langToggle: { display: 'flex', border: '1px solid #E8D9C0', borderRadius: 4, overflow: 'hidden' },
-    langBtn: (active) => ({ padding: '4px 12px', fontSize: 11, fontFamily: 'monospace', letterSpacing: '0.08em', border: 'none', cursor: 'pointer', background: active ? '#2A1F14' : 'transparent', color: active ? '#FAF6F0' : '#9E8E82', transition: 'all 0.15s' }),
-    navBack: { fontSize: 12, color: '#C4704A', textDecoration: 'none', fontFamily: 'system-ui, sans-serif', letterSpacing: '0.08em' },
+    langBtn: (active) => ({ minHeight: 44, padding: '10px 14px', fontSize: 11, fontFamily: 'monospace', letterSpacing: '0.08em', border: 'none', cursor: 'pointer', background: active ? '#2A1F14' : 'transparent', color: active ? '#FAF6F0' : '#9E8E82', transition: 'all 0.15s' }),
+    navBack: { minHeight: 44, display: 'inline-flex', alignItems: 'center', fontSize: 12, color: '#C4704A', textDecoration: 'none', fontFamily: 'system-ui, sans-serif', letterSpacing: '0.08em' },
     eyebrow: { fontFamily: 'monospace', fontSize: 11, letterSpacing: '0.18em', textTransform: 'uppercase', color: '#D4963A', marginBottom: 12 },
     heroTitle: { fontFamily: 'Georgia, serif', fontSize: 'clamp(2rem, 5vw, 3.2rem)', fontWeight: 400, color: '#2A1F14', lineHeight: 1.1, marginBottom: 14 },
     heroTitleEm: { fontStyle: 'italic', color: '#C4704A' },
@@ -618,8 +619,8 @@ Rules:
     genContent: { fontSize: 15, lineHeight: 1.85, color: '#3A2E26', fontFamily: 'Georgia, serif' },
     sectionHead: { display: 'flex', alignItems: 'baseline', borderBottom: '1px solid #E8D9C0', paddingBottom: 10, marginBottom: 24 },
     sectionLabel: { fontFamily: 'Georgia, serif', fontSize: 22, fontWeight: 400, color: '#2A1F14' },
-    tagStrip: { display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 28 },
-    tag: (a) => ({ fontSize: 12, padding: '5px 14px', borderRadius: 3, background: a ? '#C4704A' : '#E8D9C0', color: a ? '#FAF6F0' : '#2A1F14', cursor: 'pointer', border: 'none', fontFamily: 'system-ui, sans-serif', fontWeight: 300 }),
+    tagStrip: { display: 'flex', flexWrap: 'nowrap', overflowX: 'auto', WebkitOverflowScrolling: 'touch', gap: 8, marginBottom: 28, paddingBottom: 8, scrollbarWidth: 'none' },
+    tag: (a) => ({ minHeight: 42, flexShrink: 0, whiteSpace: 'nowrap', fontSize: 12, padding: '10px 14px', borderRadius: 3, background: a ? '#C4704A' : '#E8D9C0', color: a ? '#FAF6F0' : '#2A1F14', cursor: 'pointer', border: 'none', fontFamily: 'system-ui, sans-serif', fontWeight: 300 }),
     cardWrap: { borderBottom: '1px solid #E8D9C0', marginBottom: 24, paddingBottom: 24 },
     card: { display: 'grid', gridTemplateColumns: '100px 1fr', gap: 18, cursor: 'pointer' },
     thumb: (tag) => ({ borderRadius: 3, background: `linear-gradient(135deg, ${TAG_COLORS[tag] || '#C4704A'} 0%, #D4963A 100%)`, aspectRatio: '1' }),
@@ -629,15 +630,30 @@ Rules:
     meta: { fontFamily: 'monospace', fontSize: 10, color: '#9E8E82', display: 'flex', gap: 12 },
     articleBody: { padding: '20px 0 4px' },
     articleContent: { fontSize: 15, lineHeight: 1.9, color: '#3A2E26', fontFamily: 'Georgia, serif' },
-    closeBtn: { marginTop: 16, background: 'none', border: '1px solid #E8D9C0', borderRadius: 3, padding: '4px 14px', fontFamily: 'monospace', fontSize: 10, color: '#9E8E82', cursor: 'pointer', letterSpacing: '0.08em' },
+    closeBtn: { minHeight: 44, marginTop: 16, background: 'none', border: '1px solid #E8D9C0', borderRadius: 3, padding: '4px 14px', fontFamily: 'monospace', fontSize: 10, color: '#9E8E82', cursor: 'pointer', letterSpacing: '0.08em' },
     footer: { textAlign: 'center', paddingTop: 40, borderTop: '1px solid #E8D9C0', marginTop: 20 },
     footerLogo: { fontFamily: 'Georgia, serif', fontSize: 20, fontWeight: 400, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#2A1F14', marginBottom: 6 },
     footerSub: { fontFamily: 'monospace', fontSize: 10, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#9E8E82' },
   };
 
   return (
-    <div style={S.page}>
-      <nav style={S.nav}>
+    <div className="agaya-blog" style={S.page}>
+
+      <Head>
+        <title>AGAYA Blog — Fertility, explained clearly & kindly</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+      </Head>
+      <style jsx global>{`
+        html, body { overflow-x: hidden; }
+        .agaya-blog-tags::-webkit-scrollbar { display: none; }
+        @media (max-width: 640px) {
+          .agaya-blog { padding: 0 16px 48px !important; }
+          .agaya-blog-nav { margin-bottom: 28px !important; }
+          .agaya-blog-card { grid-template-columns: 72px minmax(0, 1fr) !important; gap: 12px !important; }
+          .agaya-blog button { min-height: 42px; }
+        }
+      `}</style>
+      <nav className="agaya-blog-nav" style={S.nav}>
         <div style={S.navLeft}>
           <a href="/" style={S.navLogo}>{t.logo}</a>
           <div style={S.langToggle}>
@@ -666,7 +682,7 @@ Rules:
         <h2 style={S.sectionLabel}>{t.latestArticles}</h2>
       </div>
 
-      <div style={S.tagStrip}>
+      <div className="agaya-blog-tags" style={S.tagStrip}>
         {t.tags.map(tag => {
           const val = tag === t.allTag ? 'all' : tag;
           return (
@@ -679,7 +695,7 @@ Rules:
         const isOpen = openPostId === post.id;
         return (
           <div key={post.id} style={S.cardWrap}>
-            <div style={S.card} onClick={() => setOpenPostId(isOpen ? null : post.id)}>
+            <div className="agaya-blog-card" style={S.card} onClick={() => setOpenPostId(isOpen ? null : post.id)}>
               <div style={S.thumb(post.tag)} />
               <div>
                 <p style={S.tagLabel(post.tag)}>{post.tag}</p>
