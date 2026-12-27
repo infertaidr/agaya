@@ -580,7 +580,7 @@ Rules:
   function renderContent(text) {
     if (!text) return null;
     return text.split('\n').map((line, i) => {
-      if (line.startsWith('## ')) return <h2 key={i} style={{ fontFamily: 'Georgia, serif', fontSize: 18, fontWeight: 400, color: '#2A1F14', margin: '24px 0 10px' }}>{line.slice(3)}</h2>;
+      if (line.startsWith('## ')) return <h2 key={i} style={{ fontFamily: 'Georgia, serif', fontSize: 23, fontWeight: 700, color: '#2A1F14', margin: '24px 0 10px' }}>{line.slice(3)}</h2>;
       if (line.trim() === '---') return <hr key={i} style={{ border: 'none', borderTop: '1px solid #E8D9C0', margin: '20px 0' }} />;
       if (line.trim() === '') return <br key={i} />;
       return <p key={i} style={{ marginBottom: 10 }} dangerouslySetInnerHTML={{ __html: line.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>') }} />;
@@ -591,49 +591,49 @@ Rules:
     page: { maxWidth: 860, margin: '0 auto', padding: '0 20px 60px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%', fontFamily: 'Georgia, serif', background: '#FAF6F0', minHeight: '100vh' },
     nav: { display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', justifyContent: 'space-between', padding: '18px 0', borderBottom: '1px solid #E8D9C0', marginBottom: 40 },
     navLeft: { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 14, minWidth: 0 },
-    navLogo: { fontSize: 22, fontWeight: 400, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#2A1F14', textDecoration: 'none', fontFamily: 'Georgia, serif' },
+    navLogo: { fontSize: 27, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#2A1F14', textDecoration: 'none', fontFamily: 'Georgia, serif' },
     langToggle: { display: 'flex', border: '1px solid #E8D9C0', borderRadius: 4, overflow: 'hidden' },
-    langBtn: (active) => ({ minHeight: 44, padding: '10px 14px', fontSize: 11, fontFamily: 'monospace', letterSpacing: '0.08em', border: 'none', cursor: 'pointer', background: active ? '#2A1F14' : 'transparent', color: active ? '#FAF6F0' : '#9E8E82', transition: 'all 0.15s' }),
-    navBack: { minHeight: 44, display: 'inline-flex', alignItems: 'center', fontSize: 12, color: '#C4704A', textDecoration: 'none', fontFamily: 'system-ui, sans-serif', letterSpacing: '0.08em' },
-    eyebrow: { fontFamily: 'monospace', fontSize: 11, letterSpacing: '0.18em', textTransform: 'uppercase', color: '#D4963A', marginBottom: 12 },
-    heroTitle: { fontFamily: 'Georgia, serif', fontSize: 'clamp(2rem, 5vw, 3.2rem)', fontWeight: 400, color: '#2A1F14', lineHeight: 1.1, marginBottom: 14 },
-    heroTitleEm: { fontStyle: 'italic', color: '#C4704A' },
-    heroSub: { fontSize: 15, color: '#6B5B4E', lineHeight: 1.7, fontFamily: 'system-ui, sans-serif', fontWeight: 300, maxWidth: 520, marginBottom: 40 },
+    langBtn: (active) => ({ minHeight: 44, padding: '10px 14px', fontSize: 14, fontFamily: 'monospace', letterSpacing: '0.08em', border: 'none', cursor: 'pointer', background: active ? '#2A1F14' : 'transparent', color: active ? '#FAF6F0' : '#4A3A2E', transition: 'all 0.15s' }),
+    navBack: { minHeight: 44, display: 'inline-flex', alignItems: 'center', fontSize: 15, color: '#9A4A28', textDecoration: 'none', fontFamily: 'system-ui, sans-serif', letterSpacing: '0.08em' },
+    eyebrow: { fontFamily: 'monospace', fontSize: 14, letterSpacing: '0.18em', textTransform: 'uppercase', color: '#8A5A12', marginBottom: 12 },
+    heroTitle: { fontFamily: 'Georgia, serif', fontSize: 'clamp(2rem, 5vw, 3.2rem)', fontWeight: 700, color: '#2A1F14', lineHeight: 1.1, marginBottom: 14 },
+    heroTitleEm: { fontStyle: 'italic', color: '#9A4A28' },
+    heroSub: { fontSize: 18, color: '#33261C', lineHeight: 1.7, fontFamily: 'system-ui, sans-serif', fontWeight: 500, maxWidth: 520, marginBottom: 40 },
     collab: { background: '#E1F5EE', borderRadius: 6, border: '1px solid #5DCAA5', padding: '12px 18px', marginBottom: 48, display: 'flex', alignItems: 'center', gap: 12 },
     collabDot: { width: 8, height: 8, borderRadius: '50%', background: '#1D9E75', flexShrink: 0 },
-    collabText: { fontSize: 13, color: '#085041', fontFamily: 'system-ui, sans-serif', lineHeight: 1.5 },
+    collabText: { fontSize: 16, color: '#085041', fontFamily: 'system-ui, sans-serif', lineHeight: 1.5 },
     aiBox: { background: '#2A1F14', borderRadius: 6, padding: '24px 28px', marginBottom: 48 },
-    aiLabel: { fontFamily: 'monospace', fontSize: 11, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#D4963A', marginBottom: 8 },
-    aiTitle: { fontFamily: 'Georgia, serif', fontSize: 20, fontWeight: 400, color: '#F5EFE4', marginBottom: 6 },
-    aiSub: { fontSize: 13, color: 'rgba(245,239,228,0.5)', lineHeight: 1.6, fontFamily: 'system-ui, sans-serif', marginBottom: 16 },
-    aiInput: { width: '100%', background: 'rgba(245,239,228,0.07)', border: '1px solid rgba(245,239,228,0.15)', borderRadius: 4, padding: '10px 14px', color: '#F5EFE4', fontFamily: 'system-ui, sans-serif', fontSize: 14, outline: 'none', marginBottom: 6, boxSizing: 'border-box' },
-    aiHint: { fontFamily: 'monospace', fontSize: 11, color: 'rgba(245,239,228,0.3)', marginBottom: 14 },
-    aiBtn: { width: '100%', background: '#C4704A', border: 'none', color: '#F5EFE4', padding: '11px', borderRadius: 4, fontFamily: 'monospace', fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', cursor: 'pointer' },
+    aiLabel: { fontFamily: 'monospace', fontSize: 14, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#8A5A12', marginBottom: 8 },
+    aiTitle: { fontFamily: 'Georgia, serif', fontSize: 25, fontWeight: 700, color: '#F5EFE4', marginBottom: 6 },
+    aiSub: { fontSize: 16, color: 'rgba(245,239,228,0.88)', lineHeight: 1.6, fontFamily: 'system-ui, sans-serif', marginBottom: 16 },
+    aiInput: { width: '100%', background: 'rgba(245,239,228,0.07)', border: '1px solid rgba(245,239,228,0.15)', borderRadius: 4, padding: '10px 14px', color: '#F5EFE4', fontFamily: 'system-ui, sans-serif', fontSize: 17, outline: 'none', marginBottom: 6, boxSizing: 'border-box' },
+    aiHint: { fontFamily: 'monospace', fontSize: 14, color: 'rgba(245,239,228,0.78)', marginBottom: 14 },
+    aiBtn: { width: '100%', background: '#9A4A28', border: 'none', color: '#F5EFE4', padding: '11px', borderRadius: 4, fontFamily: 'monospace', fontSize: 14, letterSpacing: '0.12em', textTransform: 'uppercase', cursor: 'pointer' },
     genBox: { background: '#fff', borderRadius: 6, border: '1px solid #E8D9C0', marginBottom: 48, overflow: 'hidden' },
     genHeader: { background: '#2A1F14', padding: '14px 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
-    genLabel: { fontFamily: 'monospace', fontSize: 11, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#D4963A' },
-    genClose: { background: 'none', border: '1px solid rgba(245,239,228,0.2)', color: 'rgba(245,239,228,0.5)', padding: '3px 10px', borderRadius: 3, fontFamily: 'monospace', fontSize: 10, cursor: 'pointer', textTransform: 'uppercase', letterSpacing: '0.08em' },
+    genLabel: { fontFamily: 'monospace', fontSize: 14, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#8A5A12' },
+    genClose: { background: 'none', border: '1px solid rgba(245,239,228,0.2)', color: 'rgba(245,239,228,0.88)', padding: '3px 10px', borderRadius: 3, fontFamily: 'monospace', fontSize: 13, cursor: 'pointer', textTransform: 'uppercase', letterSpacing: '0.08em' },
     genBody: { padding: '28px 32px' },
-    genTitle: { fontFamily: 'Georgia, serif', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 400, color: '#2A1F14', lineHeight: 1.2, marginBottom: 10 },
-    genMeta: { fontFamily: 'monospace', fontSize: 11, color: '#9E8E82', marginBottom: 20, paddingBottom: 20, borderBottom: '1px solid #E8D9C0' },
-    genContent: { fontSize: 15, lineHeight: 1.85, color: '#3A2E26', fontFamily: 'Georgia, serif' },
+    genTitle: { fontFamily: 'Georgia, serif', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 700, color: '#2A1F14', lineHeight: 1.2, marginBottom: 10 },
+    genMeta: { fontFamily: 'monospace', fontSize: 14, color: '#4A3A2E', marginBottom: 20, paddingBottom: 20, borderBottom: '1px solid #E8D9C0' },
+    genContent: { fontSize: 18, lineHeight: 1.85, color: '#3A2E26', fontFamily: 'Georgia, serif' },
     sectionHead: { display: 'flex', alignItems: 'baseline', borderBottom: '1px solid #E8D9C0', paddingBottom: 10, marginBottom: 24 },
-    sectionLabel: { fontFamily: 'Georgia, serif', fontSize: 22, fontWeight: 400, color: '#2A1F14' },
+    sectionLabel: { fontFamily: 'Georgia, serif', fontSize: 27, fontWeight: 700, color: '#2A1F14' },
     tagStrip: { display: 'flex', flexWrap: 'nowrap', overflowX: 'auto', WebkitOverflowScrolling: 'touch', gap: 8, marginBottom: 28, paddingBottom: 8, scrollbarWidth: 'none' },
-    tag: (a) => ({ minHeight: 42, flexShrink: 0, whiteSpace: 'nowrap', fontSize: 12, padding: '10px 14px', borderRadius: 3, background: a ? '#C4704A' : '#E8D9C0', color: a ? '#FAF6F0' : '#2A1F14', cursor: 'pointer', border: 'none', fontFamily: 'system-ui, sans-serif', fontWeight: 300 }),
+    tag: (a) => ({ minHeight: 42, flexShrink: 0, whiteSpace: 'nowrap', fontSize: 15, padding: '10px 14px', borderRadius: 3, background: a ? '#9A4A28' : '#E8D9C0', color: a ? '#FAF6F0' : '#2A1F14', cursor: 'pointer', border: 'none', fontFamily: 'system-ui, sans-serif', fontWeight: 500 }),
     cardWrap: { borderBottom: '1px solid #E8D9C0', marginBottom: 24, paddingBottom: 24 },
     card: { display: 'grid', gridTemplateColumns: '100px 1fr', gap: 18, cursor: 'pointer' },
     thumb: (tag) => ({ borderRadius: 3, background: `linear-gradient(135deg, ${TAG_COLORS[tag] || '#C4704A'} 0%, #D4963A 100%)`, aspectRatio: '1' }),
-    tagLabel: (tag) => ({ fontFamily: 'monospace', fontSize: 10, letterSpacing: '0.14em', textTransform: 'uppercase', color: TAG_COLORS[tag] || '#C4704A', marginBottom: 5 }),
-    cardTitle: { fontFamily: 'Georgia, serif', fontSize: 16, fontWeight: 400, lineHeight: 1.3, color: '#2A1F14', marginBottom: 6 },
-    excerpt: { fontSize: 13, color: '#6B5B4E', lineHeight: 1.6, fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: 6, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' },
-    meta: { fontFamily: 'monospace', fontSize: 10, color: '#9E8E82', display: 'flex', gap: 12 },
+    tagLabel: (tag) => ({ fontFamily: 'monospace', fontSize: 13, letterSpacing: '0.14em', textTransform: 'uppercase', color: TAG_COLORS[tag] || '#C4704A', marginBottom: 5 }),
+    cardTitle: { fontFamily: 'Georgia, serif', fontSize: 20, fontWeight: 700, lineHeight: 1.3, color: '#2A1F14', marginBottom: 6 },
+    excerpt: { fontSize: 16, color: '#33261C', lineHeight: 1.6, fontFamily: 'system-ui, sans-serif', fontWeight: 500, marginBottom: 6, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' },
+    meta: { fontFamily: 'monospace', fontSize: 13, color: '#4A3A2E', display: 'flex', gap: 12 },
     articleBody: { padding: '20px 0 4px' },
-    articleContent: { fontSize: 15, lineHeight: 1.9, color: '#3A2E26', fontFamily: 'Georgia, serif' },
-    closeBtn: { minHeight: 44, marginTop: 16, background: 'none', border: '1px solid #E8D9C0', borderRadius: 3, padding: '4px 14px', fontFamily: 'monospace', fontSize: 10, color: '#9E8E82', cursor: 'pointer', letterSpacing: '0.08em' },
+    articleContent: { fontSize: 18, lineHeight: 1.9, color: '#3A2E26', fontFamily: 'Georgia, serif' },
+    closeBtn: { minHeight: 44, marginTop: 16, background: 'none', border: '1px solid #E8D9C0', borderRadius: 3, padding: '4px 14px', fontFamily: 'monospace', fontSize: 13, color: '#4A3A2E', cursor: 'pointer', letterSpacing: '0.08em' },
     footer: { textAlign: 'center', paddingTop: 40, borderTop: '1px solid #E8D9C0', marginTop: 20 },
-    footerLogo: { fontFamily: 'Georgia, serif', fontSize: 20, fontWeight: 400, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#2A1F14', marginBottom: 6 },
-    footerSub: { fontFamily: 'monospace', fontSize: 10, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#9E8E82' },
+    footerLogo: { fontFamily: 'Georgia, serif', fontSize: 25, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#2A1F14', marginBottom: 6 },
+    footerSub: { fontFamily: 'monospace', fontSize: 13, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#4A3A2E' },
   };
 
   return (
@@ -645,6 +645,8 @@ Rules:
       </Head>
       <style jsx global>{`
         html, body { overflow-x: hidden; }
+        .agaya-blog { font-size: 17px; line-height: 1.6; color: #2A1F14; }
+        .agaya-blog p, .agaya-blog span, .agaya-blog button, .agaya-blog a, .agaya-blog input { line-height: 1.6; }
         .agaya-blog-tags::-webkit-scrollbar { display: none; }
         @media (max-width: 640px) {
           .agaya-blog { padding: 0 16px 48px !important; }
@@ -704,7 +706,7 @@ Rules:
                 <div style={S.meta}>
                   <span>{post.date}</span>
                   <span>{post.readTime}</span>
-                  <span style={{ color: '#C4704A' }}>{isOpen ? t.collapse : t.readMore}</span>
+                  <span style={{ color: '#9A4A28' }}>{isOpen ? t.collapse : t.readMore}</span>
                 </div>
               </div>
             </div>
@@ -718,10 +720,10 @@ Rules:
     background: '#E1F5EE', borderRadius: 8,
     border: '1px solid #5DCAA5', textDecoration: 'none'
   }}>
-  <span style={{ fontFamily: 'system-ui', fontSize: 13, color: '#085041' }}>
+  <span style={{ fontFamily: 'system-ui', fontSize: 16, color: '#085041' }}>
     💬 {lang === 'ko' ? '이 주제가 더 궁금하신가요?' : 'Want to know more about this topic?'}
   </span>
-  <span style={{ fontFamily: 'system-ui', fontSize: 13, fontWeight: 600, color: '#1D9E75' }}>
+  <span style={{ fontFamily: 'system-ui', fontSize: 16, fontWeight: 600, color: '#1D9E75' }}>
     {lang === 'ko' ? 'Agaya에게 물어보기 →' : 'Ask Agaya →'}
   </span>
 </a>
@@ -735,7 +737,7 @@ Rules:
       <div style={S.footer}>
         <p style={S.footerLogo}>{t.logo}</p>
         <p style={S.footerSub}>{t.footerSub}</p>
-        <p style={{ fontFamily: 'system-ui, sans-serif', fontSize: 11, color: '#9E8E82', marginTop: 10 }}>
+        <p style={{ fontFamily: 'system-ui, sans-serif', fontSize: 14, color: '#4A3A2E', marginTop: 10 }}>
           {t.footerNote} <a href="https://agaya.net" style={{ color: '#1D9E75', textDecoration: 'none' }}>agaya.net</a>
         </p>
       </div>
