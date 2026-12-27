@@ -269,8 +269,8 @@ export default function Home() {
     }
   }[lang];
 
-  const iStyle = { width: '100%', padding: '8px 12px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 14, boxSizing: 'border-box' };
-  const lStyle = { display: 'block', fontSize: 12, color: '#6b7280', marginBottom: 4 };
+  const iStyle = { width: '100%', padding: '8px 12px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 17, boxSizing: 'border-box' };
+  const lStyle = { display: 'block', fontSize: 15, color: '#1f2937', marginBottom: 4 };
 
   async function sendMessage(text) {
     if (!text.trim() || loading) return;
@@ -360,8 +360,10 @@ export default function Home() {
 
       <style jsx global>{`
         html, body { overflow-x: hidden; }
+        .agaya-home { font-size: 17px; line-height: 1.6; color: #111827; }
+        .agaya-home p, .agaya-home div, .agaya-home span, .agaya-home label, .agaya-home button, .agaya-home input, .agaya-home select, .agaya-home a { line-height: 1.6; }
         .agaya-header-actions a, .agaya-header-actions select { min-height: 44px; box-sizing: border-box; }
-        .agaya-header-actions a { display: inline-flex; align-items: center; justify-content: center; }
+        .agaya-header-actions a { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; }
         .agaya-pdf-btn { min-height: 44px; box-sizing: border-box; align-items: center; justify-content: center; }
         @media (max-width: 640px) {
           .agaya-home { padding: 16px 16px 128px !important; }
@@ -383,19 +385,19 @@ export default function Home() {
       <div className="agaya-header" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginBottom: 24, paddingBottom: 16, borderBottom: '1px solid #e5e7eb' }}>
         <img src="/dr-urangejuice.jpg" alt="Dr Urangejuice" style={{ width: 52, height: 52, borderRadius: '50%', objectFit: 'cover', objectPosition: 'top', border: '2px solid #FDBA74', flexShrink: 0 }} />
         <div className="agaya-header-text" style={{ flex: '1 1 220px', minWidth: 0 }}>
-          <h1 style={{ fontSize: 22, fontWeight: 600, margin: 0 }}>Agaya</h1>
-          <p style={{ fontSize: 13, color: '#6b7280', margin: 0 }}>Fertility AI by a Korean Doctor</p>
-          <p style={{ fontSize: 12, color: '#9ca3af', margin: '2px 0 0' }}>By Dr. Muhi Kim, a Korean OB/GYN & fertility specialist in Changwon, Korea</p>
+          <h1 style={{ fontSize: 28, fontWeight: 700, margin: 0 }}>Agaya</h1>
+          <p style={{ fontSize: 16, color: '#1f2937', margin: 0 }}>Fertility AI by a Korean Doctor</p>
+          <p style={{ fontSize: 15, color: '#374151', margin: '2px 0 0' }}>By Dr. Muhi Kim, a Korean OB/GYN & fertility specialist in Changwon, Korea</p>
         </div>
         <div className="agaya-header-actions" style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
-          <a href="/blog" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #5DCAA5', color: '#0F6E56', background: '#E1F5EE', fontSize: 12, textDecoration: 'none', fontWeight: 500 }}>
+          <a href="/blog" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #5DCAA5', color: '#0F6E56', background: '#E1F5EE', fontSize: 15, textDecoration: 'none', fontWeight: 700 }}>
             📝 Blog
           </a>
-          <a href="https://www.instagram.com/agaya_by_korean_obgyn" target="_blank" rel="noopener noreferrer" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #FDBA74', color: '#9A3412', background: '#FFF7ED', fontSize: 12, textDecoration: 'none', fontWeight: 500 }}>
+          <a href="https://www.instagram.com/agaya_by_korean_obgyn" target="_blank" rel="noopener noreferrer" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #FDBA74', color: '#9A3412', background: '#FFF7ED', fontSize: 15, textDecoration: 'none', fontWeight: 700 }}>
             🍊 Instagram
           </a>
           <select value={lang} onChange={e => setLang(e.target.value)}
-            style={{ padding: '5px 10px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 13, color: '#0F6E56', background: '#E1F5EE', cursor: 'pointer', fontWeight: 500 }}>
+            style={{ padding: '5px 10px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 16, color: '#0F6E56', background: '#E1F5EE', cursor: 'pointer', fontWeight: 700 }}>
             <option value="en">🌐 EN</option>
             <option value="ko">🇰🇷 한국어</option>
             <option value="vi">🇻🇳 VI</option>
@@ -406,15 +408,15 @@ export default function Home() {
         </div>
       </div>
 
-      <p style={{ fontSize: 12, color: '#92400E', background: '#FFFBEB', border: '1px solid #FDE68A', borderRadius: 8, padding: '8px 12px', margin: '0 0 16px', lineHeight: 1.6 }}>
-        ⚕️ General educational information only — not medical advice, diagnosis, or treatment. In an emergency, contact your local emergency services. <a href="#service-notice" style={{ color: '#B45309', fontWeight: 600 }}>Service notice & disclaimer ↓</a>
+      <p style={{ fontSize: 15, color: '#92400E', background: '#FFFBEB', border: '1px solid #FDE68A', borderRadius: 8, padding: '8px 12px', margin: '0 0 16px', lineHeight: 1.6 }}>
+        ⚕️ General educational information only — not medical advice, diagnosis, or treatment. In an emergency, contact your local emergency services. <a href="#service-notice" style={{ color: '#B45309', fontWeight: 700 }}>Service notice & disclaimer ↓</a>
       </p>
 
       <div className="agaya-banner" style={{ background: '#FFF7ED', border: '1px solid #FDBA74', borderRadius: 12, padding: '14px 16px', margin: '0 0 16px' }}>
-        <p style={{ margin: '0 0 6px', fontSize: 15, fontWeight: 700, color: '#9A3412' }}>🍊 Free Fertile Window Checklist · 무료 임신가능기간 체크리스트</p>
-        <p style={{ margin: '0 0 10px', fontSize: 13, color: '#7C2D12', lineHeight: 1.6 }}>Ovulation is one day. The window is a week. 배란은 하루, 기회는 일주일.</p>
-        <a className="agaya-pdf-btn" href="/fertile-window-checklist-en.pdf" download style={{ display: 'inline-flex', padding: '10px 14px', borderRadius: 8, background: '#F97316', color: 'white', fontSize: 13, fontWeight: 600, textDecoration: 'none', marginRight: 8 }}>English PDF ↓</a>
-        <a className="agaya-pdf-btn" href="/fertile-window-checklist-ko.pdf" download style={{ display: 'inline-flex', padding: '10px 14px', borderRadius: 8, background: 'white', color: '#9A3412', border: '1px solid #FDBA74', fontSize: 13, fontWeight: 600, textDecoration: 'none' }}>한국어 PDF ↓</a>
+        <p style={{ margin: '0 0 6px', fontSize: 18, fontWeight: 700, color: '#9A3412' }}>🍊 Free Fertile Window Checklist · 무료 임신가능기간 체크리스트</p>
+        <p style={{ margin: '0 0 10px', fontSize: 16, color: '#7C2D12', lineHeight: 1.6 }}>Ovulation is one day. The window is a week. 배란은 하루, 기회는 일주일.</p>
+        <a className="agaya-pdf-btn" href="/fertile-window-checklist-en.pdf" download style={{ display: 'inline-flex', padding: '10px 14px', borderRadius: 8, background: '#F97316', color: 'white', fontSize: 16, fontWeight: 700, textDecoration: 'none', marginRight: 8 }}>English PDF ↓</a>
+        <a className="agaya-pdf-btn" href="/fertile-window-checklist-ko.pdf" download style={{ display: 'inline-flex', padding: '10px 14px', borderRadius: 8, background: 'white', color: '#9A3412', border: '1px solid #FDBA74', fontSize: 16, fontWeight: 700, textDecoration: 'none' }}>한국어 PDF ↓</a>
       </div>
 
       {/* ── CHAT ── */}
@@ -422,33 +424,33 @@ export default function Home() {
         <div>
           <div style={{ minHeight: 280, maxHeight: 320, overflowY: 'auto', background: '#f9fafb', borderRadius: 12, padding: 16, marginBottom: 12, border: '1px solid #e5e7eb' }}>
             <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
-              <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#1D9E75', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14, flexShrink: 0 }}>🌿</div>
-              <div style={{ background: 'white', padding: '8px 12px', borderRadius: 12, fontSize: 14, border: '1px solid #e5e7eb', maxWidth: '75%' }}>{welcomeMsg[lang]}</div>
+              <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#1D9E75', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 17, flexShrink: 0 }}>🌿</div>
+              <div style={{ background: 'white', padding: '10px 14px', borderRadius: 12, fontSize: 17, lineHeight: 1.6, border: '1px solid #e5e7eb', maxWidth: '75%' }}>{welcomeMsg[lang]}</div>
             </div>
             {messages.map((m, i) => (
               <div key={i} style={{ display: 'flex', gap: 8, marginBottom: 12, flexDirection: m.role === 'user' ? 'row-reverse' : 'row' }}>
                 {m.role === 'user'
-                  ? <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#5DCAA5', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 12, color: 'white', flexShrink: 0 }}>U</div>
-                  : <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#1D9E75', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14, flexShrink: 0 }}>🌿</div>
+                  ? <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#5DCAA5', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 15, color: 'white', flexShrink: 0 }}>U</div>
+                  : <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#1D9E75', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 17, flexShrink: 0 }}>🌿</div>
                 }
-                <div style={{ background: m.role === 'user' ? '#1D9E75' : 'white', color: m.role === 'user' ? 'white' : '#111', padding: '8px 12px', borderRadius: 12, fontSize: 14, border: m.role === 'user' ? 'none' : '1px solid #e5e7eb', maxWidth: '75%', whiteSpace: 'pre-wrap' }}>{m.content}</div>
+                <div style={{ background: m.role === 'user' ? '#1D9E75' : 'white', color: m.role === 'user' ? 'white' : '#111', padding: '10px 14px', borderRadius: 12, fontSize: 17, lineHeight: 1.6, border: m.role === 'user' ? 'none' : '1px solid #e5e7eb', maxWidth: '75%', whiteSpace: 'pre-wrap' }}>{m.content}</div>
               </div>
             ))}
             {loading && (
               <div style={{ display: 'flex', gap: 8 }}>
-                <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#E1F5EE', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 12, color: '#0F6E56' }}>A</div>
-                <div style={{ background: 'white', padding: '8px 12px', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 14 }}>⏳</div>
+                <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#E1F5EE', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 15, color: '#0F6E56' }}>A</div>
+                <div style={{ background: 'white', padding: '8px 12px', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 17 }}>⏳</div>
               </div>
             )}
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 10 }}>
             {quickQ[lang].map(q => (
-              <button key={q} onClick={() => sendMessage(q)} style={{ fontSize: 12, padding: '5px 10px', borderRadius: 20, border: '1px solid #5DCAA5', color: '#0F6E56', background: '#E1F5EE', cursor: 'pointer' }}>{q}</button>
+              <button key={q} onClick={() => sendMessage(q)} style={{ fontSize: 15, padding: '5px 10px', borderRadius: 20, border: '1px solid #5DCAA5', color: '#0F6E56', background: '#E1F5EE', cursor: 'pointer' }}>{q}</button>
             ))}
           </div>
           <div style={{ display: 'flex', gap: 8 }}>
-            <input value={input} onChange={e => setInput(e.target.value)} onKeyDown={e => e.key === 'Enter' && sendMessage(input)} placeholder={L.placeholder} style={{ flex: 1, padding: '8px 12px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 14 }} />
-            <button onClick={() => sendMessage(input)} disabled={loading} style={{ padding: '8px 16px', background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 14 }}>{L.sendBtn}</button>
+            <input value={input} onChange={e => setInput(e.target.value)} onKeyDown={e => e.key === 'Enter' && sendMessage(input)} placeholder={L.placeholder} style={{ flex: 1, padding: '8px 12px', borderRadius: 8, border: '1px solid #d1d5db', fontSize: 17 }} />
+            <button onClick={() => sendMessage(input)} disabled={loading} style={{ padding: '8px 16px', background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 17 }}>{L.sendBtn}</button>
           </div>
         </div>
       )}
@@ -456,10 +458,10 @@ export default function Home() {
       {/* ── OVULATION ── */}
       {tab === 'ovulation' && (
         <div>
-          <h2 style={{ fontSize: 16, fontWeight: 600, marginBottom: 6 }}>{L.periodTitle}</h2>
-          <p style={{ fontSize: 13, color: '#6b7280', marginBottom: 16 }}>{L.periodSub}</p>
+          <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 6 }}>{L.periodTitle}</h2>
+          <p style={{ fontSize: 16, color: '#1f2937', marginBottom: 16 }}>{L.periodSub}</p>
           <div style={{ padding: '10px 14px', background: '#f9fafb', borderRadius: 10, border: '1px solid #e5e7eb', marginBottom: 16, display: 'flex', alignItems: 'center', gap: 12 }}>
-            <label style={{ fontSize: 13, color: '#6b7280', whiteSpace: 'nowrap' }}>{L.ageLabel}</label>
+            <label style={{ fontSize: 16, color: '#1f2937', whiteSpace: 'nowrap' }}>{L.ageLabel}</label>
             <input type="number" value={age} onChange={e => setAge(e.target.value)} placeholder="35" style={{ ...iStyle, width: 120 }} />
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginBottom: 20 }}>
@@ -470,14 +472,14 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <button onClick={analyzeOvulation} style={{ width: '100%', padding: 12, background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 15, fontWeight: 600, marginBottom: 16 }}>{L.analyze}</button>
-          {ovulResult && ovulResult.error && <div style={{ padding: 12, background: '#FEF3C7', borderRadius: 8, fontSize: 14, color: '#92400E' }}>{ovulResult.error}</div>}
+          <button onClick={analyzeOvulation} style={{ width: '100%', padding: 12, background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 18, fontWeight: 700, marginBottom: 16 }}>{L.analyze}</button>
+          {ovulResult && ovulResult.error && <div style={{ padding: 12, background: '#FEF3C7', borderRadius: 8, fontSize: 17, color: '#92400E' }}>{ovulResult.error}</div>}
           {ovulResult && !ovulResult.error && (
             <div>
               <div style={{ background: '#E1F5EE', borderRadius: 12, padding: '1.25rem', border: '1px solid #5DCAA5', marginBottom: 16 }}>
-                <div style={{ marginBottom: 12, padding: '8px 12px', borderRadius: 8, background: ovulResult.isIrregular ? '#FEF3C7' : '#D1FAE5', fontSize: 14, fontWeight: 600, color: ovulResult.isIrregular ? '#92400E' : '#065F46' }}>
+                <div style={{ marginBottom: 12, padding: '8px 12px', borderRadius: 8, background: ovulResult.isIrregular ? '#FEF3C7' : '#D1FAE5', fontSize: 17, fontWeight: 700, color: ovulResult.isIrregular ? '#92400E' : '#065F46' }}>
                   {ovulResult.isIrregular ? L.irregular : L.regular}
-                  {ovulResult.isIrregular && <span style={{ fontWeight: 400, fontSize: 12, display: 'block', marginTop: 4 }}>{L.irregularNote} {ovulResult.variation} {L.irregularNote2}</span>}
+                  {ovulResult.isIrregular && <span style={{ fontWeight: 400, fontSize: 15, display: 'block', marginTop: 4 }}>{L.irregularNote} {ovulResult.variation} {L.irregularNote2}</span>}
                 </div>
                 {[
                   [L.avgCycle, `${ovulResult.avg}${L.days} (${ovulResult.min}~${ovulResult.max}${L.days})`],
@@ -487,32 +489,32 @@ export default function Home() {
                   [L.nextPeriod, ovulResult.nextPeriod]
                 ].map(([label, value]) => (
                   <div key={label} style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 0', borderBottom: '1px solid #9FE1CB' }}>
-                    <span style={{ fontSize: 13, color: '#0F6E56' }}>{label}</span>
-                    <span style={{ fontSize: 14, fontWeight: 600, color: '#085041' }}>{value}</span>
+                    <span style={{ fontSize: 16, color: '#0F6E56' }}>{label}</span>
+                    <span style={{ fontSize: 17, fontWeight: 700, color: '#085041' }}>{value}</span>
                   </div>
                 ))}
-                <p style={{ fontSize: 12, color: '#6b7280', marginTop: 12 }}>{L.cycleNote}</p>
-                <div style={{ marginTop: 12, padding: '12px 14px', background: 'white', borderRadius: 8, border: '1px solid #9FE1CB', fontSize: 13, lineHeight: 1.9 }}>
+                <p style={{ fontSize: 15, color: '#1f2937', marginTop: 12 }}>{L.cycleNote}</p>
+                <div style={{ marginTop: 12, padding: '12px 14px', background: 'white', borderRadius: 8, border: '1px solid #9FE1CB', fontSize: 16, lineHeight: 1.9 }}>
                   <strong style={{ color: '#0F6E56', display: 'block', marginBottom: 6 }}>{L.tip}</strong>
                   <p style={{ margin: '4px 0' }}>{L.tipEgg}</p>
                   <p style={{ margin: '4px 0' }}>{L.tipSperm}</p>
                   <p style={{ margin: '4px 0' }}>{L.tipWhy}</p>
-                  <p style={{ margin: '6px 0 0', color: '#0F6E56', fontWeight: 600 }}>{L.tipBest}</p>
+                  <p style={{ margin: '6px 0 0', color: '#0F6E56', fontWeight: 700 }}>{L.tipBest}</p>
                 </div>
-                <div style={{ marginTop: 12, padding: '10px 12px', background: '#FEF3C7', borderRadius: 8, border: '1px solid #FCD34D', fontSize: 12, color: '#92400E', lineHeight: 1.6 }}>
+                <div style={{ marginTop: 12, padding: '10px 12px', background: '#FEF3C7', borderRadius: 8, border: '1px solid #FCD34D', fontSize: 15, color: '#92400E', lineHeight: 1.6 }}>
                   {L.disclaimer}
                 </div>
               </div>
               <div style={{ background: '#EFF6FF', borderRadius: 12, padding: '1.25rem', border: '1px solid #BFDBFE' }}>
-                <h3 style={{ fontSize: 15, fontWeight: 600, color: '#1E40AF', marginBottom: 4 }}>{L.amhInfoTitle}</h3>
-                <p style={{ fontSize: 12, color: '#6b7280', marginBottom: 14 }}>{L.amhNote}</p>
+                <h3 style={{ fontSize: 18, fontWeight: 700, color: '#1E40AF', marginBottom: 4 }}>{L.amhInfoTitle}</h3>
+                <p style={{ fontSize: 15, color: '#1f2937', marginBottom: 14 }}>{L.amhNote}</p>
                 {(AMH_INFO[lang] || AMH_INFO['en']).map((item, i) => (
                   <div key={i} style={{ marginBottom: 12, padding: '10px 14px', background: 'white', borderRadius: 10, border: '1px solid #BFDBFE' }}>
-                    <p style={{ fontSize: 13, fontWeight: 600, color: '#1E40AF', margin: '0 0 4px' }}>Q. {item.q}</p>
-                    <p style={{ fontSize: 13, color: '#374151', margin: 0, lineHeight: 1.6 }}>{item.a}</p>
+                    <p style={{ fontSize: 16, fontWeight: 700, color: '#1E40AF', margin: '0 0 4px' }}>Q. {item.q}</p>
+                    <p style={{ fontSize: 16, color: '#374151', margin: 0, lineHeight: 1.6 }}>{item.a}</p>
                   </div>
                 ))}
-                <div style={{ padding: '8px 12px', background: '#FEF3C7', borderRadius: 8, fontSize: 12, color: '#92400E', border: '1px solid #FCD34D' }}>
+                <div style={{ padding: '8px 12px', background: '#FEF3C7', borderRadius: 8, fontSize: 15, color: '#92400E', border: '1px solid #FCD34D' }}>
                   {L.amhDisclaimer}
                 </div>
               </div>
@@ -524,19 +526,19 @@ export default function Home() {
       {/* ── SYMPTOMS ── */}
       {tab === 'symptoms' && (
         <div>
-          <p style={{ fontSize: 13, color: '#6b7280', marginBottom: 12 }}>{L.symptomSub}</p>
+          <p style={{ fontSize: 16, color: '#1f2937', marginBottom: 12 }}>{L.symptomSub}</p>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, marginBottom: 16 }}>
             {(symptomList[lang] || symptomList['en']).map(s => (
-              <label key={s} onClick={() => toggleSymptom(s)} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '8px 10px', borderRadius: 8, border: '1px solid', borderColor: symptoms.includes(s) ? '#5DCAA5' : '#e5e7eb', background: symptoms.includes(s) ? '#E1F5EE' : 'white', cursor: 'pointer', fontSize: 13, color: symptoms.includes(s) ? '#0F6E56' : '#374151' }}>
+              <label key={s} onClick={() => toggleSymptom(s)} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '8px 10px', borderRadius: 8, border: '1px solid', borderColor: symptoms.includes(s) ? '#5DCAA5' : '#e5e7eb', background: symptoms.includes(s) ? '#E1F5EE' : 'white', cursor: 'pointer', fontSize: 16, color: symptoms.includes(s) ? '#0F6E56' : '#374151' }}>
                 <span>{symptoms.includes(s) ? '✓' : '○'}</span> {s}
               </label>
             ))}
           </div>
-          <button onClick={analyzeSymptoms} disabled={symptomLoading} style={{ width: '100%', padding: 10, background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 14 }}>
+          <button onClick={analyzeSymptoms} disabled={symptomLoading} style={{ width: '100%', padding: 10, background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 17 }}>
             {symptomLoading ? L.symptomLoading : L.symptomBtn}
           </button>
           {symptomResult && (
-            <div style={{ marginTop: 16, padding: 16, background: '#f9fafb', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 14, lineHeight: 1.7, whiteSpace: 'pre-wrap' }}>
+            <div style={{ marginTop: 16, padding: 16, background: '#f9fafb', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 17, lineHeight: 1.7, whiteSpace: 'pre-wrap' }}>
               {symptomResult}
             </div>
           )}
@@ -546,16 +548,16 @@ export default function Home() {
       {/* ── IMAGE (배란테스트기만) ── */}
       {tab === 'image' && (
         <div>
-          <h2 style={{ fontSize: 16, fontWeight: 600, marginBottom: 4 }}>{L.ovulTestTitle}</h2>
-          <p style={{ fontSize: 13, color: '#6b7280', marginBottom: 16 }}>{L.ovulTestSub}</p>
-          <div style={{ padding: '12px 16px', background: '#FEF3C7', borderRadius: 8, border: '1px solid #FCD34D', fontSize: 13, color: '#92400E', marginBottom: 16, lineHeight: 1.7 }}>
+          <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 4 }}>{L.ovulTestTitle}</h2>
+          <p style={{ fontSize: 16, color: '#1f2937', marginBottom: 16 }}>{L.ovulTestSub}</p>
+          <div style={{ padding: '12px 16px', background: '#FEF3C7', borderRadius: 8, border: '1px solid #FCD34D', fontSize: 16, color: '#92400E', marginBottom: 16, lineHeight: 1.7 }}>
             ⚕️ <strong>Important:</strong> This feature is not a medical act. AI-provided content is general educational information only and <strong>not a professional medical reading.</strong>
           </div>
           <div onClick={() => document.getElementById('img-upload').click()}
             style={{ border: '2px dashed #5DCAA5', borderRadius: 12, padding: 32, textAlign: 'center', background: '#f9fafb', marginBottom: 16, cursor: 'pointer' }}>
             <div style={{ fontSize: 40, marginBottom: 8 }}>🧪</div>
-            <p style={{ color: '#374151', fontSize: 14, fontWeight: 600, margin: '0 0 4px' }}>{L.ovulTestUpload}</p>
-            <p style={{ color: '#6b7280', fontSize: 12, margin: 0 }}>{L.ovulTestHint}</p>
+            <p style={{ color: '#374151', fontSize: 17, fontWeight: 700, margin: '0 0 4px' }}>{L.ovulTestUpload}</p>
+            <p style={{ color: '#1f2937', fontSize: 15, margin: 0 }}>{L.ovulTestHint}</p>
             <input type="file" id="img-upload" accept="image/*" capture="environment" style={{ display: 'none' }} onChange={e => {
               const file = e.target.files[0];
               if (!file) return;
@@ -568,17 +570,17 @@ export default function Home() {
             <div style={{ marginBottom: 16 }}>
               <img src={imgPreview} alt="Uploaded" style={{ width: '100%', maxHeight: 300, objectFit: 'contain', borderRadius: 12, border: '1px solid #e5e7eb' }} />
               <button onClick={analyzeOvulationTest} disabled={imgLoading}
-                style={{ width: '100%', padding: 12, background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 14, fontWeight: 600, marginTop: 12 }}>
+                style={{ width: '100%', padding: 12, background: '#1D9E75', color: 'white', border: 'none', borderRadius: 8, cursor: 'pointer', fontSize: 17, fontWeight: 700, marginTop: 12 }}>
                 {imgLoading ? L.ovulTestLoading : L.ovulTestBtn}
               </button>
             </div>
           )}
           {imgResult && (
             <div style={{ marginBottom: 16 }}>
-              <div style={{ padding: '8px 14px', background: '#FEF3C7', borderRadius: '8px 8px 0 0', border: '1px solid #FCD34D', borderBottom: 'none', fontSize: 12, color: '#92400E', fontWeight: 600 }}>
+              <div style={{ padding: '8px 14px', background: '#FEF3C7', borderRadius: '8px 8px 0 0', border: '1px solid #FCD34D', borderBottom: 'none', fontSize: 15, color: '#92400E', fontWeight: 700 }}>
                 {L.ovulTestDisclaimer}
               </div>
-              <div style={{ padding: 16, background: '#f9fafb', borderRadius: '0 0 12px 12px', border: '1px solid #e5e7eb', fontSize: 14, lineHeight: 1.7, whiteSpace: 'pre-wrap' }}>
+              <div style={{ padding: 16, background: '#f9fafb', borderRadius: '0 0 12px 12px', border: '1px solid #e5e7eb', fontSize: 17, lineHeight: 1.7, whiteSpace: 'pre-wrap' }}>
                 {imgResult}
               </div>
             </div>
@@ -587,14 +589,14 @@ export default function Home() {
       )}
 
       {/* ── FOOTER ── */}
-      <div id="service-notice" style={{ marginTop: 48, padding: '16px 20px', background: '#f9fafb', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 12, color: '#6b7280', lineHeight: 1.9 }}>
-        <p style={{ fontWeight: 600, color: '#374151', marginBottom: 8, fontSize: 13 }}>📋 Service Notice & Disclaimer</p>
+      <div id="service-notice" style={{ marginTop: 48, padding: '16px 20px', background: '#f9fafb', borderRadius: 12, border: '1px solid #e5e7eb', fontSize: 15, color: '#1f2937', lineHeight: 1.9 }}>
+        <p style={{ fontWeight: 700, color: '#374151', marginBottom: 8, fontSize: 16 }}>📋 Service Notice & Disclaimer</p>
         <p style={{ margin: '0 0 4px' }}>• Agaya is not a medical act and is not a licensed medical device.</p>
         <p style={{ margin: '0 0 4px' }}>• All information is for general educational purposes only and does not replace medical diagnosis, prescription, or treatment.</p>
         <p style={{ margin: '0 0 4px' }}>• Menstrual cycle data is stored only on your device and is never sent to our servers.</p>
         <p style={{ margin: '0 0 4px' }}>• In case of emergency, immediately contact your local emergency services or visit the nearest emergency room.</p>
         <p style={{ margin: '0 0 8px' }}>• By Dr. Muhi Kim, a Korean OB/GYN & fertility specialist in Changwon, Korea | <a href="https://www.instagram.com/agaya_by_korean_obgyn" target="_blank" rel="noopener noreferrer" style={{ color: '#1D9E75', textDecoration: 'none' }}>@agaya_by_korean_obgyn</a> | <a href="https://agaya.net" style={{ color: '#1D9E75', textDecoration: 'none' }}>agaya.net</a></p>
-        <p style={{ margin: 0, color: '#9ca3af' }}>© 2026 Agaya. All rights reserved.</p>
+        <p style={{ margin: 0, color: '#374151' }}>© 2026 Agaya. All rights reserved.</p>
       </div>
 
       {/* ── 하단 탭바 (4개) ── */}
@@ -609,10 +611,10 @@ export default function Home() {
           <button key={id} onClick={() => setTab(id)} style={{
             display: 'flex', flexDirection: 'column', alignItems: 'center',
             gap: 3, padding: '4px 16px', border: 'none', background: 'transparent',
-            cursor: 'pointer', color: tab === id ? '#1D9E75' : '#9ca3af',
+            cursor: 'pointer', color: tab === id ? '#065F46' : '#374151',
           }}>
             <span style={{ fontSize: 24 }}>{icon}</span>
-            <span style={{ fontSize: 10, fontWeight: tab === id ? 600 : 400 }}>{label}</span>
+            <span style={{ fontSize: 13, fontWeight: tab === id ? 600 : 400 }}>{label}</span>
           </button>
         ))}
       </div>
