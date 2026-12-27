@@ -351,22 +351,43 @@ export default function Home() {
   }
 
   return (
-    <div style={{ maxWidth: 800, margin: '0 auto', padding: '20px 20px 80px', fontFamily: 'system-ui, sans-serif' }}>
+    <div className="agaya-home" style={{ maxWidth: 800, margin: '0 auto', padding: '20px 20px 120px', fontFamily: 'system-ui, sans-serif', boxSizing: 'border-box', overflowX: 'hidden' }}>
       <Head>
         <title>AGAYA — Fertility AI by Dr. Muhi Kim</title>
         <meta name="description" content="Agaya is a fertility health information assistant by Dr. Muhi Kim, a Korean OB/GYN and fertility specialist. General educational information only — not medical advice." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
 
+      <style jsx global>{`
+        html, body { overflow-x: hidden; }
+        .agaya-header-actions a, .agaya-header-actions select { min-height: 44px; box-sizing: border-box; }
+        .agaya-header-actions a { display: inline-flex; align-items: center; justify-content: center; }
+        .agaya-pdf-btn { min-height: 44px; box-sizing: border-box; align-items: center; justify-content: center; }
+        @media (max-width: 640px) {
+          .agaya-home { padding: 16px 16px 128px !important; }
+          .agaya-header { gap: 10px !important; margin-bottom: 18px !important; }
+          .agaya-header img { width: 44px !important; height: 44px !important; }
+          .agaya-header-text { flex: 1 1 calc(100% - 60px) !important; }
+          .agaya-header-actions { margin-left: 0 !important; width: 100%; }
+          .agaya-header-actions a, .agaya-header-actions select { flex: 1 1 0; text-align: center; }
+          .agaya-banner { padding: 14px !important; }
+          .agaya-banner p { overflow-wrap: break-word; }
+          .agaya-pdf-btn { display: inline-flex !important; margin: 0 8px 0 0 !important; }
+          .agaya-home button, .agaya-home input, .agaya-home select { min-height: 44px; }
+          .agaya-tabbar { padding: 6px 4px calc(10px + env(safe-area-inset-bottom)) !important; }
+          .agaya-tabbar button { flex: 1 1 0; min-height: 52px; padding: 4px 2px !important; }
+        }
+      `}</style>
+
       {/* ── HEADER ── */}
-      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginBottom: 24, paddingBottom: 16, borderBottom: '1px solid #e5e7eb' }}>
+      <div className="agaya-header" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginBottom: 24, paddingBottom: 16, borderBottom: '1px solid #e5e7eb' }}>
         <img src="/dr-urangejuice.jpg" alt="Dr Urangejuice" style={{ width: 52, height: 52, borderRadius: '50%', objectFit: 'cover', objectPosition: 'top', border: '2px solid #FDBA74', flexShrink: 0 }} />
-        <div style={{ flex: '1 1 220px', minWidth: 0 }}>
+        <div className="agaya-header-text" style={{ flex: '1 1 220px', minWidth: 0 }}>
           <h1 style={{ fontSize: 22, fontWeight: 600, margin: 0 }}>Agaya</h1>
           <p style={{ fontSize: 13, color: '#6b7280', margin: 0 }}>Fertility AI by a Korean Doctor</p>
           <p style={{ fontSize: 12, color: '#9ca3af', margin: '2px 0 0' }}>By Dr. Muhi Kim, a Korean OB/GYN & fertility specialist in Changwon, Korea</p>
         </div>
-        <div style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
+        <div className="agaya-header-actions" style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
           <a href="/blog" style={{ padding: '4px 12px', borderRadius: 6, border: '1px solid #5DCAA5', color: '#0F6E56', background: '#E1F5EE', fontSize: 12, textDecoration: 'none', fontWeight: 500 }}>
             📝 Blog
           </a>
@@ -389,11 +410,11 @@ export default function Home() {
         ⚕️ General educational information only — not medical advice, diagnosis, or treatment. In an emergency, contact your local emergency services. <a href="#service-notice" style={{ color: '#B45309', fontWeight: 600 }}>Service notice & disclaimer ↓</a>
       </p>
 
-      <div style={{ background: '#FFF7ED', border: '1px solid #FDBA74', borderRadius: 12, padding: '14px 16px', margin: '0 0 16px' }}>
+      <div className="agaya-banner" style={{ background: '#FFF7ED', border: '1px solid #FDBA74', borderRadius: 12, padding: '14px 16px', margin: '0 0 16px' }}>
         <p style={{ margin: '0 0 6px', fontSize: 15, fontWeight: 700, color: '#9A3412' }}>🍊 Free Fertile Window Checklist · 무료 임신가능기간 체크리스트</p>
         <p style={{ margin: '0 0 10px', fontSize: 13, color: '#7C2D12', lineHeight: 1.6 }}>Ovulation is one day. The window is a week. 배란은 하루, 기회는 일주일.</p>
-        <a href="/fertile-window-checklist-en.pdf" download style={{ display: 'inline-block', padding: '7px 14px', borderRadius: 8, background: '#F97316', color: 'white', fontSize: 13, fontWeight: 600, textDecoration: 'none', marginRight: 8 }}>English PDF ↓</a>
-        <a href="/fertile-window-checklist-ko.pdf" download style={{ display: 'inline-block', padding: '7px 14px', borderRadius: 8, background: 'white', color: '#9A3412', border: '1px solid #FDBA74', fontSize: 13, fontWeight: 600, textDecoration: 'none' }}>한국어 PDF ↓</a>
+        <a className="agaya-pdf-btn" href="/fertile-window-checklist-en.pdf" download style={{ display: 'inline-flex', padding: '10px 14px', borderRadius: 8, background: '#F97316', color: 'white', fontSize: 13, fontWeight: 600, textDecoration: 'none', marginRight: 8 }}>English PDF ↓</a>
+        <a className="agaya-pdf-btn" href="/fertile-window-checklist-ko.pdf" download style={{ display: 'inline-flex', padding: '10px 14px', borderRadius: 8, background: 'white', color: '#9A3412', border: '1px solid #FDBA74', fontSize: 13, fontWeight: 600, textDecoration: 'none' }}>한국어 PDF ↓</a>
       </div>
 
       {/* ── CHAT ── */}
@@ -577,7 +598,7 @@ export default function Home() {
       </div>
 
       {/* ── 하단 탭바 (4개) ── */}
-      <div style={{
+      <div className="agaya-tabbar" style={{
         position: 'fixed', bottom: 0, left: 0, right: 0,
         background: 'white', borderTop: '1px solid #e5e7eb',
         display: 'flex', justifyContent: 'space-around',
