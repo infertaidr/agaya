@@ -4,6 +4,27 @@ import { useState } from 'react';
 const POSTS = {
   en: [
     {
+      id: 9, tag: "IVF & ART",
+      title: "A 5-Year-Old Embryo — Has It Gone Bad in the Freezer?",
+      excerpt: "A frozen embryo does not age while it is frozen. What matters is the age at egg collection, embryo quality, and your storage deadline.",
+      date: "December 28, 2026", readTime: "3 min read",
+      content: "**A frozen embryo does not age while it is frozen.**\n\nWhen an embryo is frozen, its development is paused. Time in the tank is not the same as time in the body.\n\nSo the calendar alone does not make an embryo \"spoiled.\"\n\n**What matters most is the age when the egg was collected, and the embryo's own quality.**\n\nAn embryo made from a younger egg carries that younger starting point, even if it is transferred years later.\n\nThat is why a long-stored embryo can still implant and become a baby.\n\n**But storage is not unlimited everywhere.**\n\nIn Korea, the principle under the Bioethics Act is a storage period of **5 years**.\n\nLonger storage is possible only in limited exceptions — for example, cancer treatment, or cases where the institution's committee recognizes a need, such as difficulty collecting eggs or making embryos again for health reasons.\n\nRules differ by country and clinic, so check your own consent form and deadline early.\n\n**Do not discard out of fear, and do not rush out of fear either.**\n\nIf your storage deadline is coming, that date — not the embryo's \"age\" — is what needs a plan.\n\nQuestions worth asking in clinic:\n\n- When exactly does my storage period end?\n- Is an extension possible in my case?\n- How many embryos do I have, and what grade were they?\n- What would transfer timing look like for my body now?\n\n**Frozen time is paused time. The decision deserves a calm conversation, not panic.**\n\n*General information only — not medical advice for your situation. Please discuss your own case with your care team.*\n*By Dr. Muhi Kim, a Korean OB/GYN. Made with AI character Dr Urangejuice 🍊*\n\n---"
+    },
+    {
+      id: 10, tag: "IVF & ART",
+      title: "Not Grade 1? Your Embryo Can Still Have a Chance",
+      excerpt: "An embryo grade is a snapshot of appearance, not a verdict. A lower-grade embryo can still become a baby.",
+      date: "December 28, 2026", readTime: "3 min read",
+      content: "**An embryo grade is a snapshot of appearance, not a verdict.**\n\nIn the lab, embryologists look at how an embryo looks under the microscope — how its cells are arranged and developing.\n\nThat grade helps decide the order of transfer. It does not decide the whole future.\n\n**A beautiful embryo can fail to implant. A lower-grade embryo can become a baby.**\n\nLooks and chromosome health are related, but they are not the same thing.\n\nThat is why grade alone should never be read as \"this will work\" or \"this is hopeless.\"\n\n**Grade is one piece of a bigger picture.**\n\nYour age at egg collection, how many embryos you have, your uterus, and your history all matter together.\n\nClinics usually transfer the best-looking embryo first — that is strategy, not a judgment on the rest.\n\nQuestions worth asking in clinic:\n\n- How was my embryo graded, and what does that grade mean here?\n- How many embryos do I have in total?\n- In what order will they be transferred, and why?\n- Is chromosome testing something we should discuss in my case?\n\n**Do not grieve a grade before the transfer has even happened.**\n\n**A grade describes how an embryo looks today. It does not get the final word.**\n\n*General information only — not medical advice for your situation. Please discuss your own case with your care team.*\n*By Dr. Muhi Kim, a Korean OB/GYN. Made with AI character Dr Urangejuice 🍊*\n\n---"
+    },
+    {
+      id: 11, tag: "IVF & ART",
+      title: "Bed Rest After Embryo Transfer? You Don't Need to Stay Lying Down",
+      excerpt: "Lying still all day does not make an embryo implant. Normal daily activity after transfer is generally fine.",
+      date: "December 28, 2026", readTime: "3 min read",
+      content: "**Lying still all day does not make an embryo implant.**\n\nAfter transfer, many people are afraid to move — afraid the embryo might \"fall out.\"\n\nIt cannot fall out from walking, standing, or going to the bathroom. The uterus is not an open pocket.\n\n**Normal daily activity is fine.**\n\nGentle walking, light housework, and going to work are generally okay unless your clinic tells you otherwise.\n\nWhat to avoid is the strenuous end: heavy lifting, intense exercise, and anything that leaves you exhausted or overheated.\n\n**Bed rest is not a treatment. Sometimes it only adds stress.**\n\nStaying in bed for days can make anxiety louder, sleep worse, and the two-week wait feel even longer.\n\nRest because you are tired. Not because you are afraid to move.\n\nQuestions worth asking in clinic:\n\n- Are there activities I should avoid in my specific case?\n- When can I return to exercise?\n- What symptoms should make me call the clinic?\n\n**You did not fail a transfer by standing up. And you cannot secure one by lying down.**\n\n**Move gently, live normally, and let the wait be as kind to you as possible.**\n\n*General information only — not medical advice for your situation. Please discuss your own case with your care team.*\n*By Dr. Muhi Kim, a Korean OB/GYN. Made with AI character Dr Urangejuice 🍊*\n\n---"
+    },
+    {
       id: 8, tag: 'IVF & ART',
       title: 'IUI Is Not Mini-IVF — The Real Difference Between IUI and IVF',
       excerpt: 'IUI is not a smaller version of IVF. Where fertilization happens, what each treatment requires, and which diagnosis each one actually fits.',
@@ -224,6 +245,27 @@ Levothyroxine treatment is safe and effective. Ask your doctor for TSH, Free T4,
     },
   ],
   ko: [
+    {
+      id: 9, tag: "IVF & 보조생식술",
+      title: "5년 묵은 배아, 냉동고에서 상했을까요?",
+      excerpt: "동결된 배아는 얼어 있는 동안 나이를 먹지 않아요. 중요한 건 채취 당시 나이, 배아의 질, 그리고 보관 만료일이에요.",
+      date: "2026년 12월 28일", readTime: "3분 읽기",
+      content: "**동결된 배아는 얼어 있는 동안 나이를 먹지 않아요.**\n\n배아를 동결하면 발달이 멈춰요. 탱크 안의 시간은 몸속의 시간과 달라요.\n\n그래서 오래 보관했다는 것만으로 배아가 \"상했다\"고 볼 수는 없어요.\n\n**중요한 건 난자를 채취한 나이와 배아 자체의 질이에요.**\n\n젊은 나이에 만든 배아는 몇 년 뒤 이식해도 그 출발점을 그대로 가져가요.\n\n그래서 오래 보관한 배아도 착상해서 아기가 될 수 있어요.\n\n**다만 보관이 무한한 건 아니에요.**\n\n한국에서는 생명윤리법상 원칙적으로 **보존기간이 5년**이에요.\n\n그 이상은 예외적인 경우에만 가능해요. 항암치료를 받았거나 받을 예정인 경우, 건강 문제로 다시 채취·생성이 어렵다고 기관위원회가 인정하는 경우 등이에요.\n\n나라와 병원마다 규정이 다르니, 동의서와 만료일을 미리 확인하세요.\n\n**두려움 때문에 버리지도, 두려움 때문에 서두르지도 마세요.**\n\n계획이 필요한 건 배아의 \"나이\"가 아니라 보관 만료일이에요.\n\n진료실에서 물어볼 것들:\n\n- 제 보관 기간은 정확히 언제 끝나나요?\n- 제 경우 연장이 가능한가요?\n- 배아가 몇 개 있고, 등급은 어땠나요?\n- 지금 제 몸 상태로는 이식 시기를 어떻게 잡으면 좋을까요?\n\n**동결된 시간은 멈춘 시간이에요. 결정은 공포가 아니라 차분한 상담으로 하세요.**\n\n*일반 정보이며 개인 진료 상담을 대신하지 않아요. 본인 상황은 담당 의료진과 상의하세요.*\n*한국 산부인과 전문의 김무희 제작, AI 캐릭터 Dr Urangejuice 🍊*"
+    },
+    {
+      id: 10, tag: "IVF & 보조생식술",
+      title: "1등급이 아니면 안 될까요? 배아 등급의 진짜 의미",
+      excerpt: "배아 등급은 겉모습의 사진이지 판결이 아니에요. 낮은 등급 배아도 아기가 될 수 있어요.",
+      date: "2026년 12월 28일", readTime: "3분 읽기",
+      content: "**배아 등급은 겉모습의 사진이지, 판결이 아니에요.**\n\n실험실에서는 현미경으로 배아의 모양을 봐요. 세포가 어떻게 배열되고 발달하는지를 평가하는 거예요.\n\n등급은 이식 순서를 정하는 데 도움이 돼요. 미래 전체를 정하지는 않아요.\n\n**예쁜 배아도 착상에 실패할 수 있고, 낮은 등급 배아도 아기가 될 수 있어요.**\n\n겉모습과 염색체 건강은 관련이 있지만 같은 건 아니에요.\n\n그래서 등급만 보고 \"이건 된다\", \"이건 안 된다\"고 읽으면 안 돼요.\n\n**등급은 큰 그림의 한 조각이에요.**\n\n채취 당시 나이, 배아 개수, 자궁 상태, 지금까지의 과정이 함께 중요해요.\n\n보통 가장 좋아 보이는 배아부터 이식하는데, 그건 전략이지 나머지에 대한 평가가 아니에요.\n\n진료실에서 물어볼 것들:\n\n- 제 배아 등급은 어떻게 매겨졌고, 여기서 그 등급은 무슨 의미인가요?\n- 배아가 총 몇 개 있나요?\n- 어떤 순서로 이식하고, 이유는 뭔가요?\n- 제 경우 염색체 검사를 상의할 필요가 있을까요?\n\n**이식도 하기 전에 등급 때문에 먼저 슬퍼하지 마세요.**\n\n**등급은 오늘 배아가 어떻게 보이는지를 말해요. 마지막 말은 등급이 하지 않아요.**\n\n*일반 정보이며 개인 진료 상담을 대신하지 않아요. 본인 상황은 담당 의료진과 상의하세요.*\n*한국 산부인과 전문의 김무희 제작, AI 캐릭터 Dr Urangejuice 🍊*"
+    },
+    {
+      id: 11, tag: "IVF & 보조생식술",
+      title: "이식 후 누워만 있어야 할까요? 아닙니다",
+      excerpt: "하루 종일 누워 있는다고 착상이 되는 건 아니에요. 이식 후 일상생활은 평소처럼 하셔도 돼요.",
+      date: "2026년 12월 28일", readTime: "3분 읽기",
+      content: "**하루 종일 가만히 누워 있는다고 착상이 되는 건 아니에요.**\n\n이식 후에는 움직이기가 무서운 분들이 많아요. 배아가 \"빠져나올까 봐\"요.\n\n걷거나, 서 있거나, 화장실에 간다고 배아가 빠지지 않아요. 자궁은 열린 주머니가 아니에요.\n\n**일상생활은 평소처럼 하셔도 돼요.**\n\n가벼운 산책, 가벼운 집안일, 출근은 보통 괜찮아요. 병원에서 따로 지시한 경우가 아니라면요.\n\n피할 건 무리한 쪽이에요. 무거운 것 들기, 격한 운동, 지치고 몸이 뜨거워지는 활동이요.\n\n**침상 안정은 치료가 아니에요. 오히려 스트레스만 키울 수 있어요.**\n\n며칠씩 누워 있으면 불안이 커지고, 잠도 나빠지고, 2주의 기다림이 더 길게 느껴져요.\n\n피곤하면 쉬세요. 움직이는 게 무서워서 쉬지는 마세요.\n\n진료실에서 물어볼 것들:\n\n- 제 경우 특별히 피해야 할 활동이 있나요?\n- 운동은 언제부터 다시 해도 되나요?\n- 어떤 증상이 있으면 병원에 연락해야 하나요?\n\n**일어났다고 이식에 실패한 게 아니에요. 누워 있다고 성공이 보장되는 것도 아니에요.**\n\n**가볍게 움직이고, 평소처럼 생활하고, 기다림이 조금이라도 덜 힘들게 하세요.**\n\n*일반 정보이며 개인 진료 상담을 대신하지 않아요. 본인 상황은 담당 의료진과 상의하세요.*\n*한국 산부인과 전문의 김무희 제작, AI 캐릭터 Dr Urangejuice 🍊*"
+    },
     {
       id: 8, tag: 'IVF & 보조생식술',
       title: '인공수정은 미니 시험관이 아니에요 — IUI와 IVF의 진짜 차이',
