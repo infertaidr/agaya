@@ -356,6 +356,13 @@ export default function Home() {
         <title>AGAYA — Fertility AI by Dr. Muhi Kim</title>
         <meta name="description" content="Agaya is a fertility health information assistant by Dr. Muhi Kim, a Korean OB/GYN and fertility specialist. General educational information only — not medical advice." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <link rel="manifest" href="/manifest.json" />
+        <meta name="theme-color" content="#f97316" />
+        <meta name="apple-mobile-web-app-title" content="AGAYA" />
+        <meta name="mobile-web-app-capable" content="yes" />
       </Head>
 
       <style jsx global>{`
